@@ -15,11 +15,14 @@ test_download/
 version_10/
 Home_Credit_Default_Risk/
 
-# Temporary / scratch scripts
+# Exclude Canva markdown guide and Excel files
+PRESENTATION_SLIDES_CANVA.md
+*.xlsx
+
+# Scratch & temporary artifacts
 *.log
 *.zip
 *.txt
-restore_and_flatten.py
 
 # Exclude obsolete root python scripts & notebooks
 analyze_*.py
@@ -35,12 +38,11 @@ verify_*.py
 extracted_*.py
 pipeline_v*.py
 slides_data.py
+apply_*.py
 
-# Exclude unapproved file types at root
+# Exclude other html, csv, ipynb
 *.html
-!presentation_dark_pink_blue.html
-*.xlsx
-!HomeCredit_columns_description.xlsx
+!Home_Credit_Default_Risk_Presentation.html
 *.csv
 !sample_submission.csv
 !submission.csv

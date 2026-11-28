@@ -6,18 +6,17 @@
 [![Standing](https://img.shields.io/badge/Leaderboard%20Standing-59th%20Percentile-4cc9f0.svg?style=for-the-badge)](https://github.com/amine-bessaad/home-credit-default-risk)
 [![CV Score](https://img.shields.io/badge/5--Fold%20CV-0.76543-4361ee.svg?style=for-the-badge)](https://github.com/amine-bessaad/home-credit-default-risk)
 [![Open in Colab](https://img.shields.io/badge/Google%20Colab-Run%20Pipeline-orange.svg?style=for-the-badge&logo=googlecolab)](https://colab.research.google.com/github/amine-bessaad/home-credit-default-risk/blob/main/Home_Credit_Default_Risk_Colab.ipynb)
-[![Interactive Presentation](https://img.shields.io/badge/Deck-32--Slide%20Presentation-pink.svg?style=for-the-badge&logo=html5)](presentation_dark_pink_blue.html)
+[![Interactive Presentation](https://img.shields.io/badge/Deck-32--Slide%20Presentation-pink.svg?style=for-the-badge&logo=html5)](Home_Credit_Default_Risk_Presentation.html)
 [![License: View Only](https://img.shields.io/badge/License-View%20Only-red.svg?style=for-the-badge)](LICENSE)
 
 ---
 
 ## 📑 Project Navigation & Quick Links
 
-- **Interactive Presentation Deck (32 Slides)**: [`presentation_dark_pink_blue.html`](presentation_dark_pink_blue.html)  
+- **Interactive Presentation Deck (32 Slides)**: [`Home_Credit_Default_Risk_Presentation.html`](Home_Credit_Default_Risk_Presentation.html)  
   *Standalone, edge-to-edge widescreen presentation styled after Canva's "Abstract Tech Enterprise Project Proposal in Dark Blue & Pink", featuring embedded KaTeX mathematical formulations, responsive forensic charts, and zero scrollbars.*
 - **Google Colab Notebook**: [`Home_Credit_Default_Risk_Colab.ipynb`](Home_Credit_Default_Risk_Colab.ipynb)  
   *End-to-end executable notebook with automated dataset resolution, feature engineering, Optuna Bayesian tuning, multi-model committee training, Nelder-Mead rank blending, and Platt probability calibration.*
-- **Canva Slide Script & Speaker Notes**: [`PRESENTATION_SLIDES_CANVA.md`](PRESENTATION_SLIDES_CANVA.md)  
   *Comprehensive slide-by-slide transcript, stat pills, bullet points, and verbatim speaker notes.*
 - **Standalone Pipeline Code**: [`pipeline_champion.py`](pipeline_champion.py)  
   *Modular Python pipeline for local execution, Kaggle GPU notebooks, and cloud training.*
