@@ -1,0 +1,54 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.joblib
+*.feather
+
+# Large Data Files & Output
+input/
+output/
+output_*/
+kaggle_*/
+scratch/
+test_download/
+version_10/
+Home_Credit_Default_Risk/
+
+# Temporary / scratch scripts
+*.log
+*.zip
+*.txt
+restore_and_flatten.py
+
+# Exclude obsolete root python scripts & notebooks
+analyze_*.py
+benchmark_*.py
+build_*.py
+check_*.py
+generate_*.py
+inspect_*.py
+make_*.py
+test_*.py
+update_*.py
+verify_*.py
+extracted_*.py
+pipeline_v*.py
+slides_data.py
+
+# Exclude unapproved file types at root
+*.html
+!presentation_dark_pink_blue.html
+*.xlsx
+!HomeCredit_columns_description.xlsx
+*.csv
+!sample_submission.csv
+!submission.csv
+*.ipynb
+!Home_Credit_Default_Risk_Colab.ipynb
+
+# Jupyter Notebook checkpoints & OS files
+.ipynb_checkpoints/
+.DS_Store
+desktop.ini
+Thumbs.db
